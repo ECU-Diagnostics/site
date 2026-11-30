@@ -30,6 +30,7 @@
       <div class="header__actions">
         <nav class="nav" id="nav">
           <a href="#courses">Курс</a>
+          <a href="#chip">Чип-тюнинг</a>
           <a href="#videos">Видео</a>
           <a href="#services">Услуги</a>
           <a href="#about">О нас</a>
@@ -59,6 +60,7 @@
             <a class="btn btn--ghost" href="https://t.me/Ecu_diagnostics" target="_blank" rel="noopener">Написать в Telegram</a>
           </div>
           <div class="pills">
+            <a class="pill pill--new" href="#chip">Новое: чип-тюнинг · 3 дня · 15 000 сом</a>
             <span class="pill pill--start">Старт 7 декабря</span>
             <span class="pill">12 дней · 5 часов</span>
             <span class="pill">55 000 сом</span>
@@ -72,7 +74,7 @@
           <div class="leadform__grid">
             <label>Имя<input name="name" maxlength="60" autocomplete="name" required /></label>
             <label>Телефон или Telegram<input name="contact" maxlength="60" placeholder="+996 … или @username" autocomplete="tel" required /></label>
-            <label>Что нужно<select name="need"><option value="course">Курс</option><option value="diag">Диагностика</option><option value="repair">Ремонт</option><option value="other">Другое</option></select></label>
+            <label>Что нужно<select name="need"><option value="course">Курс</option><option value="chip">Курс чип-тюнинга</option><option value="diag">Диагностика</option><option value="repair">Ремонт</option><option value="other">Другое</option></select></label>
           </div>
           <label>Вопрос или машина <span class="opt">(необязательно)</span><textarea name="msg" maxlength="600" rows="2" placeholder="например: Camry 2015, интересует курс"></textarea></label>
           <label class="leadform__hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
@@ -312,6 +314,87 @@
             <p>Оставьте <a href="#lead" data-need="course">заявку на сайте</a> или напишите в Telegram или Instagram — ответим и запишем вас.</p>
           </details>
           <a class="btn btn--primary" href="#lead" data-need="course">Оставить заявку на курс</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="chip">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker">Новый курс</p>
+          <h2>Курс чип-тюнинга за 3 дня</h2>
+          <p class="section__desc">3 дня по 5 часов, всего 15 часов · Бишкек. Как и чем прошить блок, как поднять мощность прошивкой, как делать прошивки. Старт по набору группы от 4 человек. Отдельный короткий курс только по прошивкам, без автоэлектрики.</p>
+        </header>
+
+        <div class="course">
+          <div class="course__main">
+            <div class="course__bar"><span>3 дня</span><span>5 часов в день</span><span>15 часов всего</span><span>Группа от 4 человек</span></div>
+            <div class="course__price">
+              <div class="course__price-main">
+                <span class="course__price-label">Стоимость курса</span>
+                <strong>15 000 сом</strong>
+              </div>
+              <div class="course__price-alt">
+                <span>≈ $170</span>
+                <span>≈ 81 500 ₸</span>
+              </div>
+            </div>
+            <h3 class="course__title">Программа по дням</h3>
+            <ol class="program">
+              <li>
+                <strong>Чтение и запись блока</strong>
+                <span>Как и чем прошить блок, чтобы его не убить.</span>
+                <ul class="program__points">
+                  <li>Методы OBD, Bench, Boot: когда какой выбирать</li>
+                  <li>Как включить блок на столе</li>
+                  <li>Стабильное питание во время работы</li>
+                  <li>Резервная копия перед любой записью</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Правка прошивки</strong>
+                <span>Как поднять мощность прошивкой.</span>
+                <ul class="program__points">
+                  <li>Какие параметры правят и зачем</li>
+                  <li>Этапы: чтение → копия → правка → запись → проверка</li>
+                  <li>Где граница безопасной настройки</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Практика на блоках</strong>
+                <span>Своя прошивка от начала до конца.</span>
+                <ul class="program__points">
+                  <li>Блоки, которые по OBD не пускают: переход на Bench / Boot</li>
+                  <li>Проверка после прошивки: ошибки и живые данные</li>
+                  <li>Разбор вопросов</li>
+                </ul>
+              </li>
+            </ol>
+            <div class="course__foot">
+              <div class="course__loc">
+                <span class="muted">Локация</span>
+                <strong>Бишкек</strong>
+                <span class="muted">ул. Лущихина 99а</span>
+              </div>
+              <div class="course__signup">
+                <strong class="course__start-date">НАЧАЛО КУРСА<br /><span>по набору группы</span></strong>
+                <a class="btn btn--primary" href="#lead" data-need="chip">Записаться на чип-тюнинг</a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="course__side">
+            <p class="kicker">Коротко</p>
+            <h3>Для кого</h3>
+            <p class="muted">Для тех, кто хочет за 3 дня научиться делать прошивки.</p>
+            <ul class="ticks">
+              <li>Автоэлектрики и диагносты, которые хотят добавить прошивки</li>
+              <li>Механики и владельцы сервисов</li>
+              <li>Группа от 4 человек, старт по набору</li>
+            </ul>
+            <p class="price">15 000 сом</p>
+            <a class="btn btn--ghost btn--block" href="https://t.me/Ecu_diagnostics" target="_blank" rel="noopener">Написать в Telegram</a>
+          </aside>
         </div>
       </div>
     </section>

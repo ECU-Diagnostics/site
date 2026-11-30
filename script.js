@@ -43,6 +43,7 @@
       status.textContent = status.dataset.bad;
       return;
     }
+    const chip = f.get("need") === "chip";
     btn.disabled = true;
     status.textContent = "…";
     try {
@@ -50,7 +51,8 @@
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          name: f.get("name"), contact, need: f.get("need"), car: f.get("car"), msg: f.get("msg"),
+          name: f.get("name"), contact, need: chip ? "course" : f.get("need"), car: f.get("car"),
+          msg: chip ? ("Курс чип-тюнинга (3 дня). " + String(f.get("msg") || "").slice(0, 574)).trim() : f.get("msg"),
           website: f.get("website"), consent: true, t: Date.now() - started, lang: form.dataset.lang,
         }),
       });

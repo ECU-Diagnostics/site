@@ -955,6 +955,8 @@ h3 { font-size: 1.05rem; margin-bottom: 8px; font-weight: 700; letter-spacing: -
 }
 
 .pill--start { color: var(--text); border-color: var(--line-strong); background: rgba(0, 229, 255, 0.08); }
+.pill--new { color: var(--cyan); border-color: var(--cyan); text-decoration: none; font-weight: 700; }
+.pill--new:hover { background: rgba(0, 229, 255, 0.12); }
 
 .course-more { margin-top: 40px; }
 .course-more .kicker { margin-bottom: 14px; }

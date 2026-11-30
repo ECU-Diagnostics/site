@@ -29,6 +29,7 @@
       <div class="header__actions">
         <nav class="nav" id="nav">
           <a href="#courses">Course</a>
+          <a href="#chip">Chip tuning</a>
           <a href="#videos">Videos</a>
           <a href="#services">Services</a>
           <a href="#about">About</a>
@@ -58,6 +59,7 @@
             <a class="btn btn--ghost" href="https://t.me/Ecu_diagnostics" target="_blank" rel="noopener">Message us on Telegram</a>
           </div>
           <div class="pills">
+            <a class="pill pill--new" href="#chip">New: chip tuning · 3 days · 15,000 som</a>
             <span class="pill pill--start">Starts 7 December</span>
             <span class="pill">12 days · 5 hours</span>
             <span class="pill">55,000 som (KGS)</span>
@@ -71,7 +73,7 @@
           <div class="leadform__grid">
             <label>Name<input name="name" maxlength="60" autocomplete="name" required /></label>
             <label>Phone or Telegram<input name="contact" maxlength="60" placeholder="+996 … or @username" autocomplete="tel" required /></label>
-            <label>What you need<select name="need"><option value="course">Course</option><option value="diag">Diagnostics</option><option value="repair">Repair</option><option value="other">Other</option></select></label>
+            <label>What you need<select name="need"><option value="course">Course</option><option value="chip">Chip tuning course</option><option value="diag">Diagnostics</option><option value="repair">Repair</option><option value="other">Other</option></select></label>
           </div>
           <label>Question or car <span class="opt">(optional)</span><textarea name="msg" maxlength="600" rows="2" placeholder="e.g. Camry 2015, interested in the course"></textarea></label>
           <label class="leadform__hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
@@ -311,6 +313,87 @@
             <p>Leave a <a href="#lead" data-need="course">request on the website</a> or write to us on Telegram or Instagram — we will reply and sign you up.</p>
           </details>
           <a class="btn btn--primary" href="#lead" data-need="course">Apply for the course</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="chip">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="kicker">New course</p>
+          <h2>3-day chip tuning course</h2>
+          <p class="section__desc">3 days, 5 hours a day, 15 hours in total · Bishkek. How and with what to flash an ECU, how to raise power with a remap, how to make your own files. Starts once a group of 4 or more is formed. A separate short course on ECU remapping only, without the auto electrics part.</p>
+        </header>
+
+        <div class="course">
+          <div class="course__main">
+            <div class="course__bar"><span>3 days</span><span>5 hours a day</span><span>15 hours in total</span><span>Groups of 4+</span></div>
+            <div class="course__price">
+              <div class="course__price-main">
+                <span class="course__price-label">Course fee</span>
+                <strong>15,000 som (KGS)</strong>
+              </div>
+              <div class="course__price-alt">
+                <span>≈ $170</span>
+                <span>≈ 81,500 ₸</span>
+              </div>
+            </div>
+            <h3 class="course__title">Programme by day</h3>
+            <ol class="program">
+              <li>
+                <strong>Reading and writing the ECU</strong>
+                <span>How and with what to flash an ECU without killing it.</span>
+                <ul class="program__points">
+                  <li>OBD, Bench and Boot methods: when to choose which</li>
+                  <li>How to power up an ECU on the bench</li>
+                  <li>Stable power supply while you work</li>
+                  <li>A backup before any write</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Editing the file</strong>
+                <span>How to raise power with a remap.</span>
+                <ul class="program__points">
+                  <li>Which parameters are changed and why</li>
+                  <li>Steps: read → backup → edit → write → check</li>
+                  <li>Where the safe limit is</li>
+                </ul>
+              </li>
+              <li>
+                <strong>Hands-on with ECUs</strong>
+                <span>Your own file from start to finish.</span>
+                <ul class="program__points">
+                  <li>ECUs that block OBD access: switching to Bench / Boot</li>
+                  <li>Checks after flashing: fault codes and live data</li>
+                  <li>Q&A</li>
+                </ul>
+              </li>
+            </ol>
+            <div class="course__foot">
+              <div class="course__loc">
+                <span class="muted">Location</span>
+                <strong>Bishkek</strong>
+                <span class="muted">Lushchikhina St. 99a</span>
+              </div>
+              <div class="course__signup">
+                <strong class="course__start-date">COURSE START<br /><span>once the group is full</span></strong>
+                <a class="btn btn--primary" href="#lead" data-need="chip">Sign up for chip tuning</a>
+              </div>
+            </div>
+          </div>
+
+          <aside class="course__side">
+            <p class="kicker">In short</p>
+            <h3>Who it is for</h3>
+            <p class="muted">For anyone who wants to learn to make ECU files in 3 days.</p>
+            <ul class="ticks">
+              <li>Auto electricians and diagnosticians adding ECU remapping</li>
+              <li>Mechanics and workshop owners</li>
+              <li>Groups of 4+, start once the group is full</li>
+            </ul>
+            <p class="price">15,000 som (KGS)</p>
+            <a class="btn btn--ghost btn--block" href="https://t.me/Ecu_diagnostics" target="_blank" rel="noopener">Message us on Telegram</a>
+          </aside>
         </div>
       </div>
     </section>
