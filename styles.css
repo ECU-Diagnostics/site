@@ -581,6 +581,14 @@ h3 { font-size: 1.05rem; margin-bottom: 8px; font-weight: 700; letter-spacing: -
   filter: drop-shadow(0 0 12px rgba(196, 77, 255, 0.35));
 }
 
+.course__price-note {
+  flex-basis: 100%;
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+}
+
 .course__price-alt {
   display: flex;
   flex-wrap: wrap;
